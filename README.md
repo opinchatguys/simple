@@ -35,7 +35,6 @@ The project includes a set of SQL queries and views to extract useful informatio
 
 ## License
 
-This project is open-source and available under the [MIT License](LICENSE).
+[MIT License](LICENSE).
 
-Feel free to contribute, report issues, or suggest improvements. Happy coding!
 
